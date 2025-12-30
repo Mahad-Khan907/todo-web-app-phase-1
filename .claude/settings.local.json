@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from src.main import main; import sys; sys.exit = lambda x: None; main\\(\\); print\\(''Application structure is correct''\\)\")",
+      "Bash(pip install tabulate)"
+    ]
+  }
+}
